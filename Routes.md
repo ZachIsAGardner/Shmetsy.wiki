@@ -10,11 +10,11 @@
   * DELETE /api/session - log out
 
 ## Shops
-  * GET /api/shops - returns shop information for the shop search feature
+  * GET /api/shops - returns shop information for the shops search feature
   * POST /api/shops - create a shop
 
 ## Listings
-  * GET /api/listings/:id - returns listing
+  * GET /api/listings/:id - returns listing for the listings search feature
   * POST /api/listings - creates a listing
   * PATCH /api/listings/:id - edit a listing
   * DELETE /api/listings/:id - remove a listing
