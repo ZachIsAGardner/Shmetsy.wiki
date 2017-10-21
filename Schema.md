@@ -1,7 +1,8 @@
 ## Database Schema
 
 | asdf | asdf |
-| --- | --- |
+| hi | hi |
+| hi | hi |
 
 **users**
 * id, integer, not null, primary key
