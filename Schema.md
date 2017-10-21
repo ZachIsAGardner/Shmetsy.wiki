@@ -1,7 +1,7 @@
 ## Database Schema
 
 | asdf | asdf |
-| hi | hi |
+| --- | --- |
 | hi | hi |
 
 **users**
