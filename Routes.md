@@ -23,13 +23,13 @@
   * GET /api/users/carts/:id - returns cart
 
 # Frontend Routes
+* / - recommended listings, homepage
 * /login - create a new session
 * /signup - create a new user
-* /main - random/ recommended listings, homepage
 * /shops/new - create a shop
 * /shops/:shopId - shop profile
 * /listings/new - create a listing
 * /listings/:listingId - show a listing
 * /listings/:listingId/edit - update a listing
-* /cart/:cartId/ - add item to a cart
-* /cart/:cartId/ - remove item from a cart
+* /users/carts/:cartId/new - add item to a cart
+* /users/carts/:cartId/remove - remove item from a cart
