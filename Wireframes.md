@@ -1,5 +1,3 @@
-## Wireframes
-
 ![session form](https://github.com/ZachIsAGardner/Shmetsy/blob/master/docs/wireframes/session%20form.png)
 
 ![shop view](https://github.com/ZachIsAGardner/Shmetsy/blob/master/docs/wireframes/shop%20view.png)
