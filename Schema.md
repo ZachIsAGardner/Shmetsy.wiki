@@ -1,8 +1,8 @@
 ## Database Schema
+**users**
 
-| asdf | asdf |
-| --- | --- |
-| hi | hi |
+| column name | data type | details |
+| --- | --- | --- |
 
 **users**
 * id, integer, not null, primary key
