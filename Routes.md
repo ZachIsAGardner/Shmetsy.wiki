@@ -1,30 +1,28 @@
-HTML
+# HTML
 * GET /StaticPagesController#root
 
-API Endpoints
-* Users
+# API Endpoints
+## Users
   * POST /api/users - sign up
 
-* Session
+## Session
   * POST /api/session - log in
   * DELETE /api/session - log out
 
-* Shops
+## Shops
   * GET /api/shops - returns shop information for the shop search feature
   * POST /api/shops - create a shop
 
-* Listings
+## Listings
   * GET /api/listings/:id - returns listing
   * POST /api/listings - creates a listing
   * PATCH /api/listings/:id - edit a listing
   * DELETE /api/listings/:id - remove a listing
 
-* Cart
-  * GET /api/carts/:id - returns cart
-  * PATCH /api/carts - add item to cart
-  * DELETE /api/carts - remove item from cart
+## Cart
+  * GET /api/users/carts/:id - returns cart
 
-Frontend Routes
+# Frontend Routes
 * /login - create a new session
 * /signup - create a new user
 * /main - random/ recommended listings, homepage
