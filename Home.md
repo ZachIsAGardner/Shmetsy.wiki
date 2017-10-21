@@ -2,4 +2,4 @@ Welcome to the Shmetsy wiki!
 
 ## cart
 
-![bad dog](https://github.com/ZachIsAGardner/Shmetsy/blob/master/docs/wireframes/remmy.png)
+![](https://github.com/ZachIsAGardner/Shmetsy/blob/master/docs/wireframes/cart.png)
