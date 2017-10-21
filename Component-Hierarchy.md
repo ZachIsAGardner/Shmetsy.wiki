@@ -1,15 +1,17 @@
-App
-  * Header
-  * MainPage
-  * Footer
+## Functional Component Hierarchy
+* Root
+  * App
+    * Header
+    * MainPage
+    * Footer
 
-Header
+## Header
   * Components:
     * Search
     * Session
     * Cart
 
-Listings
+## Listings
   * ListingIndexContainer + ListingIndex
     * Route: /#/listings
     * State: listings
@@ -29,19 +31,19 @@ Listings
     * Route: /#/listings/new
     * State: errors.listingForm
 
-Cart
+## Cart
   * Route: /#/users/:userId/cart
   * State: items
   * Components:
     * ListingsIndexItem
       * State: listings[id]
 
-Session
+## Session
   * SessionFormContainer + SessionForm
     * Route: /#/login & /#/signup
     * state: errors.login
 
-ListingsSearch
+## ListingsSearch
   * ListingSearchIndexContainer + ListingSearchIndex
     * Route: /#/
     * State: ui
