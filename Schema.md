@@ -1,4 +1,4 @@
-users
+## users
 
 | column name | data type | details |
 | --- | --- | --- |
@@ -12,12 +12,10 @@ users
 | updated_at | datetime | not null |
 
 
-cartitem
+## cart item
 
 | column name | data type | details |
-
 | --- | --- | --- |
-
 | id | integer | not null | primary key |
 | user_id | integer | not null |
 | listing_id | integer | not null |
@@ -26,12 +24,10 @@ cartitem
 | updated_at | datetime | not null |
 
 
-listings
+## listings
 
 | column name | data type | details |
-
 | --- | --- | --- |
-
 | id | integer not null | primary key |
 | title | string | not null | |
 | description | string | not null | |
@@ -41,12 +37,10 @@ listings
 | updated_at | datetime | not null |
 
 
-reviews
+## reviews
 
 | column name | data type | details |
-
 | --- | --- | --- |
-
 | id | integer not null | primary key |
 | user_id | integer | not null |
 | listing_id | integer | not null |
@@ -56,12 +50,10 @@ reviews
 | updated_at | datetime | not null |
 
 
-shop
+## shop
 
 | column name | data type | details |
-
 | --- | --- | --- |
-
 | id | integer | not null | primary key |
 | img_url | string | not null |
 | shopname | string | not null | indexed |
