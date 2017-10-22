@@ -15,17 +15,20 @@
   * ListingIndexContainer + ListingIndex
     * Route: /#/listings
     * State: listings
-
-  * ProfileIndexContainer + ListingIndex
-    * Route: /#/users/:userId
-    * State: listings, users
     * Components:
       * ListingsIndexItem
-        * State listings[:id], users[:id], ui
+        * State listings[:id], shops[:id], ui
+
+  * ShopShowContainer + ListingIndex
+    * Route: /#/shops/:shopId
+    * State: listings, shop
+    * Components:
+      * ListingsIndexItem
+        * State listings[:id], shops[:id], ui
 
   * ListingShowContainer + ListingShow
     * Route: /#/listings/:listingId
-    * State: listings[:id], users[:id], ui
+    * State: listings[:id], shops[:id], ui
 
   * ListingFormContainer + ListingForm
     * Route: /#/listings/new
