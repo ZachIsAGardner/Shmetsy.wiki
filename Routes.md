@@ -19,9 +19,6 @@
   * PATCH /api/listings/:id - edit a listing
   * DELETE /api/listings/:id - remove a listing
 
-## Cart
-  * GET /api/users/carts/:id - returns cart
-
 # Frontend Routes
 * / - recommended listings, homepage
 * /login - create a new session
