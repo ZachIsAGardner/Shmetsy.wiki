@@ -45,31 +45,26 @@
       3: {
         id: 3,
         username: "Charlie",
-        cart_id: 1,
         img_url "https://uproxx.files.wordpress.com/2015/11/charlie-sandwich1.jpg?quality=100&w=650"
       },
       11: {
         id: 11,
         username: "Dennis",
-        cart_id: 2,
         img_url "http://1.bp.blogspot.com/-uQ16l5LzkHY/Vq-Uk-8xN1I/AAAAAAAAAbQ/CII-xso3_YQ/s1600/maxresdefault.jpg"
       },
       13: {
         id: 13,
         username: "Frank",
-        cart_id: 3,
         img_url "https://img.maximummedia.ie/joe_ie/eyJkYXRhIjoie1widXJsXCI6XCJodHRwOlxcXC9cXFwvbWVkaWEtam9lLm1heGltdW1tZWRpYS5pZS5zMy5hbWF6b25hd3MuY29tXFxcL3dwLWNvbnRlbnRcXFwvdXBsb2Fkc1xcXC8yMDE3XFxcLzA0XFxcLzI0MTExNTA0XFxcL0ZyYW5rLVJleW5vbGRzLVBJQy5wbmdcIixcIndpZHRoXCI6NjQ3LFwiaGVpZ2h0XCI6MzQwLFwiZGVmYXVsdFwiOlwiaHR0cHM6XFxcL1xcXC93d3cuam9lLmllXFxcL2Fzc2V0c1xcXC9pbWFnZXNcXFwvam9lXFxcL25vLWltYWdlLnBuZz92PTRcIn0iLCJoYXNoIjoiYTYwNTcyNDk1YTA0OGE0OTAzNjgxOTNjNjEwNzg4YjExYzM1ODA4NiJ9/frank-reynolds-pic.png"
       },
       22: {
         id: 22,
         username: "Mac",
-        cart_id: 4,
         img_url "http://jivetshirts.com/wp-content/uploads/2013/03/beer-deer-sunny-t-shirt1.png"
       },
       23: {
         id: 23,
         username: "Dee",
-        cart_id: 5
         img_url "https://uproxx.files.wordpress.com/2015/09/dee-always-sunny.jpg?quality=100&w=650"
       }
     },
