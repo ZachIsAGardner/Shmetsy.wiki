@@ -28,5 +28,3 @@
 * /listings/new - create a listing
 * /listings/:listingId - show a listing
 * /listings/:listingId/edit - update a listing
-* /users/carts/:cartId/new - add item to a cart
-* /users/carts/:cartId/remove - remove item from a cart
