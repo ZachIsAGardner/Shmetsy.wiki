@@ -2,7 +2,7 @@ Welcome to the Shmetsy wiki!!!
 
 # Shmetsy Proposal 
 
-[Shmetsy Heroku](http://bestanimations.com/Humans/Skeletons/skeleton-animated-gif-3.gif)
+[Shmetsy Heroku](https://github.com/ZachIsAGardner/Shmetsy)
 
 * [Component Hierarchy](https://github.com/ZachIsAGardner/Shmetsy/wiki/Component-Hierarchy)
 * [MVP List](https://github.com/ZachIsAGardner/Shmetsy/wiki/MVP-List)
