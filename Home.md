@@ -2,7 +2,7 @@ Welcome to the Shmetsy wiki!!!
 
 # Shmetsy Proposal 
 
-[Shmetsy Heroku](https://github.com/ZachIsAGardner/Shmetsy)
+[Shmetsy Heroku](https://shmetsy.herokuapp.com/#/)
 
 * [Component Hierarchy](https://github.com/ZachIsAGardner/Shmetsy/wiki/Component-Hierarchy)
 * [MVP List](https://github.com/ZachIsAGardner/Shmetsy/wiki/MVP-List)
